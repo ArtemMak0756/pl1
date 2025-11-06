@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Aorynos - Doświadczaj czystej zabawy bez żadnego ryzyka!</title>
+<meta content="Experience pure fun without any risks at Aorynos. Play free games instantly in your browser with no downloads, no commitments, and complete security." name="description"/>
+<meta content="free slots, online games, no risk gaming, browser games, instant play, slot games, entertainment" name="keywords"/>
+<meta content="Aorynos" name="author"/>
+<meta content="Aorynos - Experience Pure Fun Without Any Risks!" property="og:title"/>
+<meta content="Play captivating free games with no financial stakes. Enjoy instant access to amazing slot games directly in your browser." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="Aorynos - Experience Pure Fun Without Any Risks!" name="twitter:title"/>
+<meta content="Play captivating free games with no financial stakes. Enjoy instant access to amazing slot games directly in your browser." name="twitter:description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="./styles/main.css" rel="stylesheet"/>
+<link href="/favicon.svg" rel="icon" sizes="any" type="image/svg+xml"/><link href="/favicon.svg" rel="apple-touch-icon"/><link href="/site.webmanifest" rel="manifest"/></head>
+<body>
+<!-- Age Verification Popup -->
+<div class="modal age-modal" id="ageModal">
+    <div class="modal-content age-modal-content">
+        <img alt="18+" class="age-icon" src="./img/disclaimer-18.png" />
+        <h2>Witamy w Aorynos</h2>
+        <p>Ta strona jest przeznaczona wyłącznie dla użytkowników, którzy ukończyli 18 lat. Klikając „Wejdź”, potwierdzasz, że masz co najmniej 18 lat. Jeśli nie masz ukończonych 18 lat, natychmiast opuść stronę.</p>
+        <button class="btn-primary" id="enterBtn">WEJDŹ</button>
+        <button class="btn-secondary" id="leaveBtn">OPUŚĆ</button>
+    </div>
+</div>
+<!-- Black Screen -->
+<div class="black-screen" id="blackScreen">
+    <div class="black-screen-content">
+        <h2>Odmowa dostępu</h2>
+        <p>Ta strona jest przeznaczona wyłącznie dla użytkowników 18+.</p>
+    </div>
+</div>
+<!-- Cookie Policy Popup -->
+<div class="modal cookie-modal" id="cookieModal">
+    <div class="modal-content cookie-modal-content">
+        <img alt="Cookie" class="cookie-icon" src="./img/cookie-icon.svg" />
+        <h2>Polityka plików cookie</h2>
+        <p>Aorynos wykorzystuje pliki cookie, aby poprawić komfort przeglądania i zwiększyć funkcjonalność strony. Pliki te pozwalają nam personalizować Twoje doświadczenie i zapewniać funkcje ułatwiające korzystanie z naszej platformy.</p>
+        <p>Korzystając z Aorynos, wyrażasz zgodę na używanie plików cookie. Możesz zmienić swoje preferencje dotyczące plików cookie lub je zablokować w ustawieniach przeglądarki, jednak może to ograniczyć niektóre funkcje strony.</p>
+        <button class="btn-primary" id="acceptCookies">AKCEPTUJ COOKIES</button>
+        <button class="btn-link" id="moreInfo">WIĘCEJ INFORMACJI</button>
+    </div>
+</div>
+<!-- Success Form Popup -->
+<div class="modal success-modal" id="successModal">
+    <div class="modal-content success-modal-content">
+        <h2>Dziękujemy!</h2>
+        <p>Twoja wiadomość została pomyślnie wysłana. Skontaktujemy się z Tobą wkrótce!</p>
+        <button class="btn-primary" id="closeSuccess">ZAMKNIJ</button>
+    </div>
+</div>
+<div class="main-content" id="mainContent">
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <a href="/">Aorynos</a>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a class="nav-link" href="#main">Główna</a>
+                <a class="nav-link" href="why-choose.html">Dlaczego warto</a>
+                <a class="nav-link" href="best-games.html">Najlepsze gry</a>
+                <a class="nav-link" href="services.html">Nasze usługi</a>
+                <a class="nav-link" href="team.html">Poznaj zespół</a>
+                <a class="nav-link" href="user-reviews.html">Opinie użytkowników</a>
+                <a class="nav-link" href="reach-out.html">Kontakt</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+    <!-- Main Section -->
+<main>
+    <section class="notice">
+        <div class="container">
+            <div class="notice-content">
+                <img alt="18+" class="notice-icon" src="./img/18.png" />
+                <span>Ta platforma została stworzona wyłącznie w celach rozrywkowych i nie obejmuje zakładów ani nagród pieniężnych.</span>
+            </div>
+        </div>
+    </section>
+<!-- Hero Section -->
+    <section class="hero" id="main">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Aorynos: Doświadczaj czystej zabawy bez żadnego ryzyka!</h1>
+                    <p>Odkryj szeroki wybór wciągających aktywności, które gwarantują świetną zabawę bez jakichkolwiek stawek finansowych.
+                        Bez udziału pieniędzy możesz w pełni skupić się na przyjemności i odkrywaniu nowych emocji.
+                        To wszystko po to, aby cieszyć się rozgrywką bez zmartwień – tylko czysta frajda.</p>
+                    <a class="btn-primary" href="/best-games.html">Zagraj teraz za darmo</a>
+                </div>
+                <div class="hero-image">
+                    <img alt="Gaming Dice" class="dice-image" src="./img/hero.png" />
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Why Play Section -->
+    <section class="why-play" id="services">
+        <div class="container">
+            <h2>Dlaczego warto grać z Aorynos?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <h3>Całkowicie darmowe gry</h3>
+                    <p>W Aorynos możesz cieszyć się godzinami rozrywki bez żadnych zobowiązań finansowych. Wszystkie nasze gry są całkowicie darmowe — bez subskrypcji i ukrytych opłat.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>Bez pobierania i czekania</h3>
+                    <p>Przejdź od razu do akcji. Nie ma potrzeby niczego pobierać — kliknij i zacznij grać w swoje ulubione gry natychmiast w przeglądarce!</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>Twoje dane są z nami bezpieczne</h3>
+                    <p>Rozumiemy, jak ważne jest bezpieczeństwo. Aorynos korzysta z najnowszych technologii zabezpieczeń, aby Twoja rozgrywka była nie tylko przyjemna, ale i bezpieczna.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>Graj o każdej porze, na dowolnym urządzeniu</h3>
+                    <p>Graj w swoje ulubione gry na telefonie, tablecie lub komputerze. Aorynos zapewnia tę samą wysoką jakość rozgrywki na wszystkich urządzeniach.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>Nieograniczony dostęp do gier</h3>
+                    <p>Z Aorynos nie ma żadnych ograniczeń czasowych. Graj tyle, ile chcesz, kiedy tylko masz ochotę — to Ty decydujesz o swoim czasie zabawy.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>Graj bez zmartwień</h3>
+                    <p>Ciesz się godzinami zabawy bez żadnych ukrytych kosztów. Aorynos gwarantuje beztroskie i przyjazne środowisko do gry przez cały dzień.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Skontaktuj się z Aorynos w razie pytań lub potrzeby pomocy</h2>
+            <p>Potrzebujesz pomocy lub masz pytanie? Aorynos jest zawsze gotowe, aby Ci pomóc.
+                Niezależnie od tego, czy odkrywasz nasze gry, szukasz wsparcia, czy po prostu chcesz dowiedzieć się więcej — z przyjemnością odpowiemy.
+                Skontaktuj się z nami już dziś!</p>
+            <div class="contact-info">
+                <p><strong>Adres:</strong> 456 Play Street, Sydney, NSW 2000, Poland</p>
+                <p><strong>Email:</strong> support@Aorynos.com</p>
+                <p><strong>Telefon:</strong> +61 2 1234 5678</p>
+            </div>
+            <form class="contact-form" id="form">
+                <input name="name" placeholder="Imię" required="" type="text" />
+                <input name="phone" placeholder="Telefon" required="" type="tel" />
+                <input name="email" placeholder="E-mail" required="" type="email" />
+                <button class="btn-primary" type="submit">WYŚLIJ WIADOMOŚĆ</button>
+            </form>
+        </div>
+    </section>
+<!-- Disclaimer Section -->
+    <section class="disclaimer" id="team">
+        <div class="container">
+            <div class="disclaimer-content">
+                <img alt="18+" class="disclaimer-icon" src="./img/disclaimer-18.png" />
+                <h2>Oświadczenie (18+)</h2>
+                <p>W Aorynos oferujemy ekscytujące, darmowe gry bez udziału prawdziwych pieniędzy.
+                    Nasza platforma została stworzona wyłącznie w celach rozrywkowych, bez ryzyka finansowego czy elementów hazardu.
+                    Korzystając z Aorynos, potwierdzasz, że wszystkie gry służą jedynie rozrywce, a nie prawdziwym zakładom pieniężnym.
+                    Graj odpowiedzialnie i baw się dobrze!</p>
+            </div>
+        </div>
+    </section>
+</main>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-brand">
+                <h3>Aorynos</h3>
+            </div>
+            <div class="footer-platforms">
+                <img alt="Platforms" src="./img/icons.png" />
+            </div>
+            <nav class="footer-nav">
+                <a href="/">Strona główna</a>
+                <a href="/why-choose.html">Dlaczego FunZone</a>
+                <a href="/services.html">Nasza oferta</a>
+                <a href="/best-games.html">Najlepsze gry</a>
+                <a href="/team.html">Kim jesteśmy</a>
+                <a href="/user-reviews.html">Opinie</a>
+                <a href="/reach-out.html">Skontaktuj się z nami</a>
+            </nav>
+            <div class="footer-badges">
+                <a href="https://www.gamcare.org.uk/">
+                    <img alt="GamCare" src="./img/comp-1.png" />
+                </a>
+                <a href="https://gamblingtherapy.org/">
+                    <img alt="Gambling Therapy" src="./img/comp-2.png" />
+                </a>
+                <a href="https://www.gambleaware.org/">
+                    <img alt="GambleAware" src="./img/comp-3.png" />
+                </a>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright Aorynos, 2025. © Wszelkie prawa zastrzeżone</p>
+                <div class="footer-links">
+                    <a href="/privacy.html">Polityka prywatności</a>
+                    <a href="/terms.html">Warunki użytkowania</a>
+                    <a href="/responsible-gaming.html">Odpowiedzialna gra</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+<script src="./js/index.js"></script>
+</body>
+</html>

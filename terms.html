@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Aorynos - Doświadczaj czystej zabawy bez żadnego ryzyka!</title>
+<meta content="Experience pure fun without any risks at Aorynos. Play free games instantly in your browser with no downloads, no commitments, and complete security." name="description"/>
+<meta content="free slots, online games, no risk gaming, browser games, instant play, slot games, entertainment" name="keywords"/>
+<meta content="Aorynos" name="author"/>
+<meta content="Aorynos - Experience Pure Fun Without Any Risks!" property="og:title"/>
+<meta content="Play captivating free games with no financial stakes. Enjoy instant access to amazing slot games directly in your browser." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="Aorynos - Experience Pure Fun Without Any Risks!" name="twitter:title"/>
+<meta content="Play captivating free games with no financial stakes. Enjoy instant access to amazing slot games directly in your browser." name="twitter:description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="./styles/main.css" rel="stylesheet"/>
+<link href="/favicon.svg" rel="icon" sizes="any" type="image/svg+xml"/><link href="/favicon.svg" rel="apple-touch-icon"/><link href="/site.webmanifest" rel="manifest"/></head>
+<body>
+<!-- Age Verification Popup -->
+<div class="modal age-modal" id="ageModal">
+    <div class="modal-content age-modal-content">
+        <img alt="18+" class="age-icon" src="./img/disclaimer-18.png" />
+        <h2>Witamy w Aorynos</h2>
+        <p>Ta strona jest przeznaczona wyłącznie dla użytkowników, którzy ukończyli 18 lat. Klikając „Wejdź”, potwierdzasz, że masz co najmniej 18 lat. Jeśli nie masz ukończonych 18 lat, natychmiast opuść stronę.</p>
+        <button class="btn-primary" id="enterBtn">WEJDŹ</button>
+        <button class="btn-secondary" id="leaveBtn">OPUŚĆ</button>
+    </div>
+</div>
+<!-- Black Screen -->
+<div class="black-screen" id="blackScreen">
+    <div class="black-screen-content">
+        <h2>Odmowa dostępu</h2>
+        <p>Ta strona jest przeznaczona wyłącznie dla użytkowników 18+.</p>
+    </div>
+</div>
+<!-- Cookie Policy Popup -->
+<div class="modal cookie-modal" id="cookieModal">
+    <div class="modal-content cookie-modal-content">
+        <img alt="Cookie" class="cookie-icon" src="./img/cookie-icon.svg" />
+        <h2>Polityka plików cookie</h2>
+        <p>Aorynos wykorzystuje pliki cookie, aby poprawić komfort przeglądania i zwiększyć funkcjonalność strony. Pliki te pozwalają nam personalizować Twoje doświadczenie i zapewniać funkcje ułatwiające korzystanie z naszej platformy.</p>
+        <p>Korzystając z Aorynos, wyrażasz zgodę na używanie plików cookie. Możesz zmienić swoje preferencje dotyczące plików cookie lub je zablokować w ustawieniach przeglądarki, jednak może to ograniczyć niektóre funkcje strony.</p>
+        <button class="btn-primary" id="acceptCookies">AKCEPTUJ COOKIES</button>
+        <button class="btn-link" id="moreInfo">WIĘCEJ INFORMACJI</button>
+    </div>
+</div>
+<!-- Success Form Popup -->
+<div class="modal success-modal" id="successModal">
+    <div class="modal-content success-modal-content">
+        <h2>Dziękujemy!</h2>
+        <p>Twoja wiadomość została pomyślnie wysłana. Skontaktujemy się z Tobą wkrótce!</p>
+        <button class="btn-primary" id="closeSuccess">ZAMKNIJ</button>
+    </div>
+</div>
+<div class="main-content" id="mainContent">
+<!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <a href="/">Aorynos</a>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a class="nav-link" href="#main">Główna</a>
+                <a class="nav-link" href="why-choose.html">Dlaczego warto</a>
+                <a class="nav-link" href="best-games.html">Najlepsze gry</a>
+                <a class="nav-link" href="services.html">Nasze usługi</a>
+                <a class="nav-link" href="team.html">Poznaj zespół</a>
+                <a class="nav-link" href="user-reviews.html">Opinie użytkowników</a>
+                <a class="nav-link" href="reach-out.html">Kontakt</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+<main>
+    <section class="policy">
+        <div class="container">
+            <div class="policy__content">
+                <h1 class="policy__title">Warunki użytkowania</h1>
+                <div class="policy__text">
+                    <p>Data wejścia w życie: 22.08.2025</p>
+                    <br />
+                    <p>Korzystając z Magic-slottime, zgadzasz się na przestrzeganie niniejszych Warunków użytkowania.
+                        Warunki te regulują korzystanie z naszej strony internetowej i usług, dlatego prosimy o dokładne ich przeczytanie.</p>
+                    <br />
+                    <h2>Dozwolone użytkowanie</h2>
+                    <br />
+                    <p>Zgadzasz się korzystać z Magic-slottime wyłącznie w celach zgodnych z prawem.
+                        Wszelkie działania, które zakłócają działanie naszej platformy lub naruszają prawa innych osób, są zabronione.</p>
+                    <br />
+                    <h2>Odpowiedzialność za konto</h2>
+                    <br />
+                    <p>Jesteś odpowiedzialny za zachowanie poufności danych swojego konta.
+                        Jeśli podejrzewasz nieautoryzowany dostęp do konta, skontaktuj się z nami niezwłocznie pod adresem: support@magic-slottime.com.</p>
+                    <br />
+                    <h2>Rozwiązanie umowy</h2>
+                    <br />
+                    <p>Zastrzegamy sobie prawo do zawieszenia lub zakończenia dostępu do Magic-slottime w przypadku naruszenia niniejszych Warunków użytkowania.
+                        Możemy również w dowolnym momencie zmodyfikować lub czasowo zawiesić nasze usługi.</p>
+                    <br />
+                    <h2>Ograniczenie odpowiedzialności</h2>
+                    <br />
+                    <p>Dokładamy wszelkich starań, aby zapewnić jak najlepsze doświadczenie użytkownika, jednak Magic-slottime nie ponosi odpowiedzialności za żadne szkody wynikające z korzystania z platformy,
+                        w tym za utratę danych lub przerwy w działaniu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-brand">
+                <h3>Aorynos</h3>
+            </div>
+            <div class="footer-platforms">
+                <img alt="Platforms" src="./img/icons.png" />
+            </div>
+            <nav class="footer-nav">
+                <a href="/">Strona główna</a>
+                <a href="/why-choose.html">Dlaczego FunZone</a>
+                <a href="/services.html">Nasza oferta</a>
+                <a href="/best-games.html">Najlepsze gry</a>
+                <a href="/team.html">Kim jesteśmy</a>
+                <a href="/user-reviews.html">Opinie</a>
+                <a href="/reach-out.html">Skontaktuj się z nami</a>
+            </nav>
+            <div class="footer-badges">
+                <a href="https://www.gamcare.org.uk/">
+                    <img alt="GamCare" src="./img/comp-1.png" />
+                </a>
+                <a href="https://gamblingtherapy.org/">
+                    <img alt="Gambling Therapy" src="./img/comp-2.png" />
+                </a>
+                <a href="https://www.gambleaware.org/">
+                    <img alt="GambleAware" src="./img/comp-3.png" />
+                </a>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright Aorynos, 2025. © Wszelkie prawa zastrzeżone</p>
+                <div class="footer-links">
+                    <a href="/privacy.html">Polityka prywatności</a>
+                    <a href="/terms.html">Warunki użytkowania</a>
+                    <a href="/responsible-gaming.html">Odpowiedzialna gra</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+<script src="./js/index.js"></script>
+</body>
+</html>

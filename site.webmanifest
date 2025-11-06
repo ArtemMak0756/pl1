@@ -1,0 +1,18 @@
+{
+  "name": "Aorynos - Experience Pure Fun Without Any Risks!",
+  "short_name": "Aorynos",
+  "description": "Experience pure fun without any risks at Aorynos. Play free games instantly in your browser with no downloads, no commitments, and complete security.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "en",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
